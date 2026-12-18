@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teacher Anna Clara · Aulas de inglês online</title>
+<meta name="description" content="Aulas de inglês online, ao vivo e individuais, do seu jeito e no seu ritmo. Aula experimental grátis de 30 minutos.">
+<meta property="og:title" content="Teacher Anna Clara · Aulas de inglês online">
+<meta property="og:description" content="Inglês do seu jeito, no seu ritmo. Aula experimental grátis de 30 minutos.">
+<meta property="og:image" content="avatar.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#a3b48f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23eeaaa8'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='900' font-size='28' text-anchor='middle' fill='%232a2622'%3EAC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f6efe9;--ink:#2a2622;--sage:#a3b48f;--deep:#5f7f4e;--coral:#eeaaa8;--line:#2a2622;--soft:#fbf6f2;--muted:#5a524c;--pt:#4f7044;--card:#fffaf8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Figtree,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1140px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,84px);padding-inline:max(5vw,18px)}
+.pt{color:var(--pt);font-size:.92em;font-style:italic;margin:4px 0 0}
+body.nopt .pt{display:none}
+
+/* top bar */
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.me{display:flex;gap:12px;align-items:center}
+.av{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid var(--line);flex:none;background:var(--coral)}
+.me b{display:block;font-size:17px}
+.me span{font-size:15px;color:var(--ink);opacity:.8}
+.tog{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px 6px 6px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:700 15px Figtree,sans-serif;cursor:pointer}
+.tog i{width:40px;height:24px;border-radius:999px;background:#9b938d;position:relative;flex:none;transition:background .2s}
+.tog i::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}
+.tog[aria-pressed=true] i{background:var(--deep)}
+.tog[aria-pressed=true] i::after{transform:translateX(16px)}
+
+/* hero */
+.hero{background:var(--sage);border-bottom:3px solid var(--line)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(34px,5.6vw,60px)}
+.hero h1+.pt{font-size:19px;margin-top:10px;color:#34502b}
+.hero .pt{color:#34502b}
+.lead{font-size:18px;max-width:34em;margin:18px 0 0}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding:0;list-style:none}
+.badges li{background:var(--soft);border:2px solid var(--line);border-radius:999px;padding:6px 14px;font:700 14px Figtree,sans-serif}
+.btns{display:grid;gap:14px;max-width:460px;margin-top:26px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 20px;border-radius:16px;font:800 17px Figtree,sans-serif;text-decoration:none;border:3px solid var(--line);cursor:pointer;background:var(--bg);color:var(--ink);box-shadow:4px 4px 0 var(--line);transition:transform .12s,box-shadow .12s;text-align:center}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--line)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--line)}
+.btn.main{background:var(--coral);color:#2a2622}
+.btn svg{width:22px;height:22px;flex:none}
+.btn small{display:block;font-weight:600;font-size:13px;font-style:normal;color:inherit}
+:focus-visible{outline:3px solid #c2412f;outline-offset:3px}
+
+/* flashcard */
+.deck{position:relative;padding:14px 10px 10px}
+.deck::before{content:"";position:absolute;inset:14px 10px 10px;border-radius:22px;background:var(--coral);border:3px solid var(--line);transform:rotate(-5deg)}
+.flip{position:relative;z-index:1;display:block;width:100%;min-height:290px;aspect-ratio:5/3.5;border:3px solid var(--line);border-radius:22px;padding:0;cursor:pointer;background:var(--card);color:#2a2622;text-align:left;font:inherit;box-shadow:6px 6px 0 var(--line);background-image:repeating-linear-gradient(transparent 0 37px,#d5e6d9 37px 39px);background-position:0 66px}
+.face{position:absolute;inset:0;padding:22px clamp(18px,4vw,30px);display:flex;flex-direction:column}
+.face.back{display:none}
+.flip.on .front{display:none}
+.flip.on .back{display:flex}
+.tag{align-self:flex-start;font:800 13px Figtree,sans-serif;background:#5f7f4e;color:#fff;border-radius:999px;padding:5px 12px}
+.word{font:800 clamp(30px,4.8vw,46px)/1.08 Unbounded,sans-serif;letter-spacing:-.02em;margin-top:auto}
+.ipa{font-size:17px;color:#5a524c;margin-top:6px}
+.hint{margin-top:auto;font:600 22px Caveat,cursive;color:#c2412f}
+.mean{font:800 clamp(19px,2.6vw,23px)/1.25 Figtree,sans-serif;margin-top:14px}
+.ptw{font:700 17px Figtree,sans-serif;color:#4f7044;margin-top:6px}
+body.nopt .ptw{display:none}
+.ex{font:600 clamp(22px,2.6vw,26px)/1.2 Caveat,cursive;color:#5f7f4e;margin-top:auto}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:18px;font-weight:800}
+.nav button{min-width:52px;min-height:46px;border-radius:14px;border:3px solid var(--line);background:var(--bg);color:var(--ink);font:800 18px Figtree,sans-serif;cursor:pointer;box-shadow:3px 3px 0 var(--line)}
+
+.ticker{background:var(--coral);color:#2a2622;border-bottom:3px solid var(--line);overflow:hidden;white-space:nowrap;font:800 18px Unbounded,sans-serif;padding:14px 0}
+.ticker div{display:inline-block;animation:run 38s linear infinite}
+.ticker span{margin:0 22px}
+@keyframes run{to{transform:translateX(-50%)}}
+
+.sec h2{font-size:clamp(28px,4.2vw,44px)}
+.sec h2+.pt{font-size:17px;margin-top:8px}
+.sub{color:var(--muted);margin:12px 0 26px;max-width:40em}
+
+/* goals */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 18px}
+.chip{min-height:48px;padding:0 18px;border-radius:999px;border:3px solid var(--line);background:var(--bg);color:var(--ink);font:800 16px Figtree,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--deep);color:#fff;box-shadow:3px 3px 0 var(--line)}
+.chip em{font-style:normal;font-weight:600;opacity:.75}
+body.nopt .chip em{display:none}
+.pick{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;background:var(--soft);border:3px solid var(--line);border-radius:22px;padding:22px}
+.pick h3{font-size:22px;margin-bottom:6px}
+.pick p{margin:0;color:var(--muted)}
+
+/* about */
+.about{background:var(--soft);border-block:3px solid var(--line)}
+.agrid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.photo{width:clamp(280px,34vw,360px);height:auto;display:block;transform:rotate(-3deg);filter:drop-shadow(6px 8px 10px rgba(30,40,30,.28))}
+.about p{margin:12px 0 0;max-width:40em}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px;padding:0;list-style:none}
+.why li{background:var(--bg);border:2px solid var(--line);border-radius:16px;padding:14px}
+.why b{display:block;font:800 15px Unbounded,sans-serif;margin-bottom:4px}
+.why span{font-size:15px;color:var(--muted)}
+
+/* prices */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.cls{background:var(--soft);border:3px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:6px;box-shadow:5px 5px 0 var(--sage)}
+.cls h3{font-size:20px}
+.cls p{margin:0;color:var(--muted)}
+.cls .grow{flex:1}
+.price{font:800 26px Unbounded,sans-serif;white-space:nowrap;margin-top:10px}
+.price small{font:600 15px Figtree,sans-serif;color:var(--muted)}
+.per{font-size:14px;color:var(--muted)}
+.incl{display:flex;flex-wrap:wrap;gap:8px 22px;margin:22px 0 0;padding:0;list-style:none;font-weight:700;font-size:15px}
+.incl li::before{content:"✓ ";color:var(--deep);font-weight:800}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.step{background:var(--sage);color:#2a2622;border:3px solid var(--line);border-radius:22px;padding:20px}
+.step .num{font:800 30px Unbounded,sans-serif;color:#34502b}
+.step h3{font-size:19px;margin:4px 0 6px}
+.step p{margin:0}
+.step .pt{color:#34502b}
+
+/* booking */
+.trial{background:var(--deep);color:#fff;border-block:3px solid var(--line)}
+.trial .sub{color:#e3eedb}
+.trial .pt{color:#f3dccf}
+.tgrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:start}
+.note{border:2px dashed #f3dccf;border-radius:16px;padding:16px 18px;font-size:16px}
+.note b{color:var(--coral)}
+.form{background:var(--card);color:#2a2622;border:3px solid #2a2622;border-radius:22px;padding:clamp(20px,4vw,32px);box-shadow:8px 8px 0 #2f4227}
+.form .pt{color:#4f7044}
+.lbl{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font:800 17px Figtree,sans-serif;margin:22px 0 10px}
+.lbl:first-child{margin-top:0}
+.lbl em{font-style:italic;font-weight:600;color:#4f7044;font-size:15px}
+body.nopt .lbl em{display:none}
+.lbl small{font-weight:600;color:#5a524c}
+.n{width:28px;height:28px;border-radius:50%;background:var(--coral);border:2px solid #2a2622;display:grid;place-items:center;font-size:14px;flex:none}
+.form input,.form select{width:100%;min-height:50px;padding:10px 14px;font:16px Figtree,sans-serif;border:2px solid #2a2622;background:#fff;color:#2a2622;border-radius:12px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.op{min-height:48px;border:2px solid #2a2622;background:#fff;color:#2a2622;border-radius:12px;padding:8px 14px;font:800 15px Figtree,sans-serif;cursor:pointer}
+.op small{display:block;font-weight:600;font-size:12px;color:#5a524c}
+.op[aria-pressed=true]{background:#5f7f4e;color:#fff;box-shadow:3px 3px 0 #2a2622}
+.op[aria-pressed=true] small{color:#e3eedb}
+.send{margin-top:24px;width:100%;border-color:#2a2622;box-shadow:4px 4px 0 #2a2622}
+.send[aria-disabled=true]{opacity:.45;pointer-events:none;box-shadow:none}
+.fine{text-align:center;font-size:14px;color:#5a524c;margin:10px 0 0}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px}
+details{border-bottom:2px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font:800 18px Figtree,sans-serif;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:800 22px Unbounded,sans-serif;line-height:1}
+details[open] summary::after{content:"–"}
+summary .pt{display:block;font-size:15px;font-weight:600;margin-top:2px}
+details>p{margin:0 0 16px;color:var(--muted);max-width:44em}
+
+.end{background:var(--coral);color:#2a2622;border-top:3px solid var(--line)}
+.egrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:28px;align-items:center}
+.end h2{font-size:clamp(30px,4.6vw,48px)}
+.end .pt{color:#5a2418}
+footer{background:#2f4227;color:#e6efe8;font-size:15px;padding:26px max(5vw,18px) 96px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{text-decoration:none;font-weight:700}
+
+/* floating whatsapp */
+.fab{position:fixed;right:16px;bottom:16px;z-index:20;display:flex;align-items:center;gap:8px;min-height:54px;padding:0 18px 0 14px;border-radius:999px;background:#25d366;color:#0b2e17;border:3px solid var(--line);box-shadow:4px 4px 0 var(--line);font:800 16px Figtree,sans-serif;text-decoration:none;transition:opacity .2s,transform .2s}
+.fab svg{width:26px;height:26px}
+.fab.hide{opacity:0;transform:translateY(20px);pointer-events:none}
+
+@media(max-width:860px){.hgrid,.tgrid,.faq,.egrid{grid-template-columns:minmax(0,1fr)}.steps,.why{grid-template-columns:minmax(0,1fr)}.faq{gap:8px}}
+@media(max-width:600px){.pick,.agrid{grid-template-columns:minmax(0,1fr)}.photo{margin-inline:auto}.btns{max-width:none}.flip{aspect-ratio:auto;min-height:280px}.lead{font-size:17px}.ticker{font-size:15px}.fab span{display:none}.fab{padding:0 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker div{animation:none}.btn,.tog i,.tog i::after,.fab{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <div class="me">
+        <img class="av" src="avatar.jpg" alt="" width="58" height="58">
+        <div><b>Teacher Anna Clara</b><span>Online English classes</span></div>
+      </div>
+      <button class="tog" id="tog" type="button" aria-pressed="true"><i></i>Português</button>
+    </div>
+    <div class="hgrid">
+      <div>
+        <h1>English your way, at your own pace</h1>
+        <p class="pt">Inglês do seu jeito, no seu ritmo.</p>
+        <p class="lead">Live 1:1 online classes built around you: your goals, your interests and the way you like to learn.</p>
+        <p class="pt">Aulas ao vivo e individuais, feitas sob medida para você: seus objetivos, seus interesses e o seu jeito de aprender.</p>
+        <ul class="badges">
+          <li>💻 1:1 online</li><li>⭐ Teacher since 2018</li><li>⏱️ ~1h classes</li><li>🌱 All levels</li><li>📝 Material after every class</li>
+        </ul>
+        <div class="btns">
+          <a class="btn main" href="#trial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            <span>Book a free 30-min trial<small class="pt">Aula experimental grátis</small></span>
+          </a>
+          <div class="row2">
+            <a class="btn" href="https://www.instagram.com/teacher.annaclara/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+            <a class="btn" href="https://www.tiktok.com/@sparklingwatern1fan" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2-2.8V9.1a6.3 6.3 0 1 0 5.4 6.3V8.6a7.9 7.9 0 0 0 4.4 1.3V6.5a4.5 4.5 0 0 1-4.4-4.5Z"/></svg>TikTok</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="deck">
+          <button class="flip" id="card" type="button" aria-live="polite" aria-label="Flashcard, tap to flip">
+            <span class="face front"><span class="tag" id="tagF">Phrase of the day</span><span class="word" id="word"></span><span class="ipa" id="ipa"></span><span class="hint">tap to flip it →</span></span>
+            <span class="face back"><span class="tag">Meaning</span><span class="mean" id="mean"></span><span class="ptw" id="ptw"></span><span class="ex" id="ex"></span></span>
+          </button>
+        </div>
+        <div class="nav">
+          <button type="button" id="prev" aria-label="Previous card">←</button>
+          <span id="count">1 / 8</span>
+          <button type="button" id="next" aria-label="Next card">→</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+
+<section class="band sec" id="goal">
+  <div class="wrap">
+    <h2>What do you want English for?</h2>
+    <p class="pt">Para que você quer o inglês?</p>
+    <div class="chips" id="chips" role="group" aria-label="Your goal"></div>
+    <div class="pick">
+      <div><h3 id="pickT"></h3><p id="pickD"></p><p class="pt" id="pickP"></p></div>
+      <a class="btn main" href="#trial">Book a trial for this</a>
+    </div>
+  </div>
+</section>
+
+<section class="band sec about" id="about">
+  <div class="wrap agrid">
+    <img class="photo" src="sticker.webp" alt="Anna Clara" width="640" height="560" loading="lazy">
+    <div>
+      <h2>Hi, I'm Anna Clara!</h2>
+      <p class="pt">Oi, eu sou a Anna Clara!</p>
+      <p>I’ve been teaching English since 2018, to students at every level. My classes are relaxed and full of real conversation, and every class is planned around what you want to get out of English.</p>
+      <p class="pt">Dou aulas de inglês desde 2018, para alunos de todos os níveis. Minhas aulas são leves, cheias de conversa de verdade, e cada uma é pensada para o que você quer do inglês.</p>
+      <ul class="why">
+        <li><b>Real talk</b><span>Topics from your life, not from a boring textbook.</span></li>
+        <li><b>Your pace</b><span>A plan made for your goal and your schedule.</span></li>
+        <li><b>Your way</b><span>Movies, work, travel or deep talks: we use what you love.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="classes">
+  <div class="wrap">
+    <h2>Prices for 2027</h2>
+    <p class="pt">Valores 2027</p>
+    <p class="sub">Individual classes, live online. Monthly price.<span class="pt" style="display:block">Aulas individuais, ao vivo e online. Valor mensal.</span></p>
+    <div class="grid" id="grid"></div>
+    <ul class="incl">
+      <li>Free trial first</li><li>Class summary + exercises</li><li>Reschedule with 24h notice</li><li>Pay monthly by Pix</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sec" style="padding-top:0">
+  <div class="wrap">
+    <h2>How it starts</h2>
+    <p class="pt">Como começa</p>
+    <p class="sub">No long contracts. Try it first, then decide.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Send a message</h3><p>Tell me your goal and the best days and times for you.</p><p class="pt">Me conte seu objetivo e seus melhores horários.</p></div>
+      <div class="step"><div class="num">2</div><h3>Free trial</h3><p>30 minutes to chat, check your level and see how classes work.</p><p class="pt">30 minutos para conversar e ver seu nível.</p></div>
+      <div class="step"><div class="num">3</div><h3>Your plan</h3><p>A weekly schedule and a study path made for your goal.</p><p class="pt">Um horário fixo e um plano de estudos para o seu objetivo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sec trial" id="trial">
+  <div class="wrap tgrid">
+    <div>
+      <h2>Book your free 30-minute trial</h2>
+      <p class="pt">Agende sua aula experimental grátis de 30 minutos</p>
+      <p class="sub">Online, on video. We chat, I check your level and we plan where you start.</p>
+      <div class="note"><b>How it works:</b> tell me when you're usually free. The button opens WhatsApp with your message ready, and I'll reply with an exact time.<p class="pt">Diga quando você costuma ter tempo. O botão abre o WhatsApp com a mensagem pronta, e eu respondo com o horário certinho.</p></div>
+    </div>
+    <div class="form">
+      <label class="lbl" for="nome"><span class="n">1</span>Your name <em>seu nome</em></label>
+      <input type="text" id="nome" autocomplete="given-name" placeholder="What should I call you?">
+      <label class="lbl" for="goalSel"><span class="n">2</span>Your goal <em>seu objetivo</em></label>
+      <select id="goalSel"></select>
+      <span class="lbl"><span class="n">3</span>Best days <em>melhores dias</em> <small>(pick one or more)</small></span>
+      <div class="opts" id="dias" role="group" aria-label="Best days"></div>
+      <span class="lbl"><span class="n">4</span>Best time <em>melhor período</em> <small>(Brasília)</small></span>
+      <div class="opts" id="periodos" role="group" aria-label="Best time"></div>
+      <a class="btn main send" id="enviar" target="_blank" rel="noopener" aria-disabled="true">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.5 11.5 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+        <span id="enviarT">Fill in your name, days and time</span>
+      </a>
+      <p class="fine">The message is written for you, ready to send on WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sec" id="faq">
+  <div class="wrap faq">
+    <div><h2>Questions</h2><p class="pt">Dúvidas</p><p class="sub">Anything else? Just send me a message.</p></div>
+    <div>
+      <details><summary><span>What level do I need to be?<span class="pt">Preciso ter algum nível?</span></span></summary><p>Any level. Total beginners and advanced students are both welcome; the trial class is where we find your starting point.</p><p class="pt">Qualquer nível. Iniciantes e avançados são bem-vindos; na aula experimental a gente descobre seu ponto de partida.</p></details>
+      <details><summary><span>How long is each class?<span class="pt">Quanto tempo dura cada aula?</span></span></summary><p>Regular classes are about 55 to 60 minutes. The free trial is 30 minutes.</p><p class="pt">As aulas regulares têm cerca de 55 a 60 minutos. A aula experimental grátis tem 30 minutos.</p></details>
+      <details><summary><span>How do I pay?<span class="pt">Como eu pago?</span></span></summary><p>Monthly, by Pix, at the start of each month.</p><p class="pt">Mensalmente, por Pix, no começo de cada mês.</p></details>
+      <details><summary><span>What if I miss a class?<span class="pt">E se eu faltar?</span></span></summary><p>Let me know at least 24 hours before and we reschedule it in the same month.</p><p class="pt">Me avise com 24 horas de antecedência e a gente remarca no mesmo mês.</p></details>
+      <details><summary><span>Will I get material?<span class="pt">Vou receber material?</span></span></summary><p>Yes. After every class you get a summary with new vocabulary, examples and short exercises.</p><p class="pt">Sim. Depois de cada aula você recebe um resumo com vocabulário novo, exemplos e exercícios.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band end">
+  <div class="wrap egrid">
+    <div><h2>Your first class is on me</h2><p class="pt">A primeira aula é por minha conta</p></div>
+    <a class="btn" href="#trial">Book a free 30-min trial</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="ano">2027</span> Teacher Anna Clara · Online English classes</span>
+    <span><a id="waFoot" href="#" target="_blank" rel="noopener">WhatsApp (31) 99809-2229</a> · <a href="https://www.instagram.com/teacher.annaclara/" target="_blank" rel="noopener">@teacher.annaclara</a> · <a href="https://www.tiktok.com/@sparklingwatern1fan" target="_blank" rel="noopener">TikTok</a></span>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Message Anna Clara on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.5 11.5 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+<script>
+{
+/* ===== EDITE AQUI ===== */
+const PHONE='5531998092229';
+const classes=[
+ {t:'1x a week',d:'One 1-hour class every week.',pd:'1x por semana',p:'R$ 390',u:'/ month'},
+ {t:'2x a week',d:'Two 1-hour classes every week.',pd:'2x por semana',p:'R$ 570',u:'/ month'},
+ {t:'3x a week',d:'Three 1-hour classes every week.',pd:'3x por semana',p:'R$ 830',u:'/ month'}
+];
+/* ====================== */
+const wa=t=>'https://wa.me/'+PHONE+(t?'?text='+encodeURIComponent(t):'');
+const $=id=>document.getElementById(id);
+$('ano').textContent=new Date().getFullYear();
+const hello=wa('Hi Anna Clara! I saw your website and I’d like to know more about your English classes.');
+$('fab').href=hello;$('waFoot').href=hello;
+
+const cards=[
+ {w:'break the ice',p:'/breɪk ði aɪs/',m:'to start a conversation so people feel relaxed',t:'quebrar o gelo',e:'"I told a joke to break the ice."'},
+ {w:'I’m running late',p:'/aɪm ˈrʌnɪŋ leɪt/',m:'I’m going to arrive later than planned',t:'estou atrasado(a)',e:'"Sorry, I’m running late, see you at 7:15!"'},
+ {w:'catch up',p:'/kætʃ ʌp/',m:'to talk with someone you haven’t seen for a while',t:'colocar o papo em dia',e:'"Let’s grab a coffee and catch up."'},
+ {w:'it’s up to you',p:'/ɪts ʌp tə juː/',m:'you decide, I’m happy either way',t:'você que sabe',e:'"Pizza or sushi? It’s up to you."'},
+ {w:'looking forward to it',p:'/ˈlʊkɪŋ ˈfɔːwəd tʊ ɪt/',m:'excited about something in the future',t:'ansioso(a) por isso (no bom sentido)',e:'"Our trip is next week, I’m looking forward to it!"'},
+ {w:'hang on',p:'/hæŋ ɒn/',m:'wait a moment',t:'peraí, espera um pouco',e:'"Hang on, let me find my passport."'},
+ {w:'no worries',p:'/nəʊ ˈwʌriz/',m:'it’s fine, don’t worry about it',t:'tranquilo, sem problemas',e:'"You forgot? No worries!"'},
+ {w:'I’m broke',p:'/aɪm brəʊk/',m:'I have no money right now',t:'estou sem grana',e:'"Can’t go out tonight, I’m broke."'}
+];
+const goals=[
+ {k:'Conversation',pk:'conversação',t:'Conversation 1:1',d:'Real topics, natural phrases and pronunciation, so you sound more like you.',pd:'Assuntos reais, frases naturais e pronúncia, para você soar mais como você.'},
+ {k:'Work',pk:'trabalho',t:'Business English',d:'Meetings, emails, presentations and calls, practised with situations from your job.',pd:'Reuniões, e-mails, apresentações e ligações do seu trabalho.'},
+ {k:'Travel',pk:'viagem',t:'English for travel',d:'Airports, hotels, restaurants and small talk, so you can handle any trip.',pd:'Aeroporto, hotel, restaurante e conversa do dia a dia em viagens.'},
+ {k:'Interviews',pk:'entrevistas',t:'Job interview prep',d:'Tell your story in English and practise with mock interviews.',pd:'Conte sua história em inglês e treine com entrevistas simuladas.'},
+ {k:'Exams',pk:'provas',t:'Exam prep',d:'Focused practice for TOEFL, IELTS or Cambridge, with timed tasks and feedback.',pd:'Preparação para TOEFL, IELTS ou Cambridge, com simulados.'}
+];
+
+/* portuguese toggle */
+let showPt=true;
+try{if(localStorage.getItem('ac-pt')==='0')showPt=false}catch(e){}
+const tog=$('tog');
+const setPt=()=>{document.body.classList.toggle('nopt',!showPt);tog.setAttribute('aria-pressed',showPt)};
+tog.addEventListener('click',()=>{showPt=!showPt;setPt();try{localStorage.setItem('ac-pt',showPt?'1':'0')}catch(e){}});
+setPt();
+
+/* flashcards */
+let i=0;const card=$('card');
+const show=()=>{const c=cards[i];$('word').textContent=c.w;$('ipa').textContent=c.p;$('mean').textContent=c.m;$('ptw').textContent='Em português: '+c.t;$('ex').textContent=c.e;$('count').textContent=(i+1)+' / '+cards.length;$('tagF').textContent=i===0?'Phrase of the day':'Phrase '+(i+1);card.classList.remove('on')};
+card.addEventListener('click',()=>card.classList.toggle('on'));
+const go=d=>{i=(i+d+cards.length)%cards.length;show()};
+$('next').addEventListener('click',()=>go(1));
+$('prev').addEventListener('click',()=>go(-1));
+document.addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea'))return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+show();
+const tk=cards.map(c=>'<span>'+c.w+'</span><span>✦</span>').join('');
+$('tick').innerHTML=tk+tk;
+
+/* goals */
+let g=0;const chips=$('chips'),goalSel=$('goalSel');
+chips.innerHTML=goals.map((x,n)=>'<button type="button" class="chip" data-n="'+n+'">'+x.k+' <em>'+x.pk+'</em></button>').join('');
+goalSel.innerHTML=goals.map((x,n)=>'<option value="'+n+'">'+x.k+' ('+x.pk+')</option>').join('');
+const pick=()=>{const x=goals[g];$('pickT').textContent='Our focus: '+x.t;$('pickD').textContent=x.d;$('pickP').textContent=x.pd;goalSel.value=g;chips.querySelectorAll('.chip').forEach((b,n)=>b.setAttribute('aria-pressed',n===g))};
+
+/* prices */
+$('grid').innerHTML=classes.map(c=>'<div class="cls"><h3>'+c.t+'</h3><p>'+c.d+'</p><p class="pt grow">'+c.pd+'</p><div class="price">'+c.p+' <small>'+c.u+'</small></div></div>').join('');
+
+/* booking: days + period, never goes out of date */
+const DAYS=[['Mon','seg','Monday'],['Tue','ter','Tuesday'],['Wed','qua','Wednesday'],['Thu','qui','Thursday'],['Fri','sex','Friday'],['Sat','sáb','Saturday']];
+const PERIODS=[['Morning','manhã','morning'],['Afternoon','tarde','afternoon'],['Evening','noite','evening']];
+const selD=new Set();let selP=null;
+const dias=$('dias'),per=$('periodos'),nome=$('nome'),enviar=$('enviar');
+dias.innerHTML=DAYS.map((d,n)=>'<button type="button" class="op" aria-pressed="false" data-n="'+n+'">'+d[0]+'<small>'+d[1]+'</small></button>').join('');
+per.innerHTML=PERIODS.map((p,n)=>'<button type="button" class="op" aria-pressed="false" data-n="'+n+'">'+p[0]+'<small>'+p[1]+'</small></button>').join('');
+const list=a=>a.length<2?a[0]:a.slice(0,-1).join(', ')+' or '+a[a.length-1];
+const check=()=>{const ok=nome.value.trim()&&selD.size&&selP!==null;enviar.setAttribute('aria-disabled',ok?'false':'true');
+ if(ok){const ds=[...selD].sort().map(n=>DAYS[n][2]);$('enviarT').textContent='Send on WhatsApp';
+  enviar.href=wa('Hi Anna Clara! My name is '+nome.value.trim()+' and I’d like to book a free 30-minute English trial class. My goal is '+goals[g].k.toLowerCase()+'. I’m usually free on '+list(ds)+' in the '+PERIODS[selP][2]+' (Brasília time). Which times do you have?')}
+ else{$('enviarT').textContent='Fill in your name, days and time';enviar.removeAttribute('href')}};
+dias.addEventListener('click',e=>{const b=e.target.closest('.op');if(!b)return;const n=+b.dataset.n;selD.has(n)?selD.delete(n):selD.add(n);b.setAttribute('aria-pressed',selD.has(n));check()});
+per.addEventListener('click',e=>{const b=e.target.closest('.op');if(!b)return;selP=+b.dataset.n;per.querySelectorAll('.op').forEach(x=>x.setAttribute('aria-pressed',x===b));check()});
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;g=+b.dataset.n;pick();check()});
+goalSel.addEventListener('change',()=>{g=+goalSel.value;pick();check()});
+nome.addEventListener('input',check);
+pick();check();
+
+/* hide floating button while the booking form is on screen */
+const fab=$('fab');
+if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(en=>fab.classList.toggle('hide',en.isIntersecting)),{threshold:.2}).observe($('trial'))}
+}
+</script>
+</body>
+</html>

@@ -255,6 +255,7 @@ main>section{background:var(--card);border:3px solid var(--ink);box-shadow:5px 5
 ::selection{background:var(--coral)}
 /* games in one row that scrolls sideways on small screens */
 .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tabs::-webkit-scrollbar{display:none}.tab{flex:none;white-space:nowrap}
+.xlink{text-align:center;margin:0 auto 22px;padding:0 16px}.xlink a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;min-height:50px;padding:0 24px;font-size:16px;font-weight:800;--acc:#5f7f4e}
 .by{max-width:760px;margin:0 auto;padding:0 16px 40px;text-align:center;color:var(--mute);font-weight:700;font-size:14px}.by a{color:var(--ink);font-weight:800}
 </style>
 </head>
@@ -385,6 +386,7 @@ main>section{background:var(--card);border:3px solid var(--ink);box-shadow:5px 5
 <p class="score" id="rscore"></p>
 </section>
 </main>
+<div class="xlink"><a class="btn main" id="toBr" href="https://claude.ai/artifact/2TLXmRJKZasqpQ2Y6Lp6Rh" target="_blank" rel="noopener">📘 Practice on English Break →</a></div>
 <footer class="by">Made with care by <a href="https://teacheranna.netlify.app" target="_blank" rel="noopener">Teacher Anna</a> · Want live classes? <a href="https://teacheranna.netlify.app" target="_blank" rel="noopener">English with Anna →</a></footer>
 
 <div class="who" id="who" hidden>
@@ -578,6 +580,7 @@ const learnHTML=w=>{const L=LEARN[String(w).toUpperCase()];if(!L)return "";const
   return `<div class="learn"><button class="say" type="button" data-say="${esc(String(w).toLowerCase()+". "+ex)}" aria-label="Listen" title="Listen">🔊</button><div><b>${esc(String(w).toLowerCase())}</b> ${esc(d)}<i>“${esc(ex)}”</i></div></div>`};
 /* after a mistake: a link to the matching topic on English Break (#fo opens Food & cooking, #learn-ps the present simple guide) */
 const BREAK_URL=/netlify\.app$/.test(location.hostname)?"/break/":"https://claude.ai/artifact/2TLXmRJKZasqpQ2Y6Lp6Rh";
+{const a=$("toBr");if(a&&/netlify\.app$/.test(location.hostname)){a.href="/break/";a.target="_self"}}
 const BT={fo:"Food & cooking",cl:"Clothes",pe:"Personality",fe:"Feelings",jo:"Jobs & work",ho:"House & home",tr:"Travel",he:"Health & body",we:"Weather & nature",mn:"Money & shopping",te:"Technology",to:"Town & city",sp:"Sports & hobbies"};
 const BW={fo:"SUGAR KNIFE CANDY BREAD LEMON HONEY FRESH SWEET DRINK PLATE MILK EAT SPOON OIL NUT EGG CHEESE CARROT SALT TOMATO MEAT TOAST PASTA OVEN GLASS BOTTLE SANDWICH STRAWBERRY POTATO VEGETABLE FLOUR TEA APPLE COFFEE",
  we:"PLANT STORM CLOUD FIELD STONE ICE JUNGLE DESERT SUMMER WINTER SUNNY EARTH SNOWMAN RAINBOW STAR RAIN SNOW TREE WIND MOON UMBRELLA",

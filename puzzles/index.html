@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>English Puzzles</title>
+<title>The Game Room</title>
 <meta name="claude:search" content="Eight English vocabulary puzzles in one magazine: a five-letter word guess with a daily word, mini crosswords, cryptic clues, a hot-and-cold word game, word groups, letter scrambles, a timed category race and riddles. Easy, Medium and Challenging levels, a meaning card with a listen button after each solve, points per player and a daily streak. After a mistake, a link opens the matching topic on English Break for more practice. Bright section colors like a puzzle magazine.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -262,7 +262,7 @@ main>section{background:var(--card);border:3px solid var(--ink);box-shadow:5px 5
 <body data-t="w">
 <header class="band"><div class="top">
 <div class="head">
-<h1>English <span class="tl" aria-label="Puzzles"><i>P</i><i>U</i><i>Z</i><i>Z</i><i>L</i><i>E</i><i>S</i></span></h1>
+<h1>The Game <span class="tl" aria-label="Room"><i>R</i><i>O</i><i>O</i><i>M</i></span></h1>
 <button id="me" type="button">Who's playing?</button>
 </div>
 <div class="tabs" role="tablist" id="tabs">
@@ -386,7 +386,7 @@ main>section{background:var(--card);border:3px solid var(--ink);box-shadow:5px 5
 <p class="score" id="rscore"></p>
 </section>
 </main>
-<div class="xlink"><a class="btn main" id="toBr" href="https://claude.ai/artifact/2TLXmRJKZasqpQ2Y6Lp6Rh" target="_blank" rel="noopener">📘 Practice on English Break →</a></div>
+<div class="xlink"><a class="btn main" id="toBr" href="https://claude.ai/artifact/2TLXmRJKZasqpQ2Y6Lp6Rh" target="_blank" rel="noopener">📘 Go to The Practice Room →</a></div>
 <footer class="by">Made with care by <a href="https://teacheranna.netlify.app" target="_blank" rel="noopener">Teacher Anna</a> · Want live classes? <a href="https://teacheranna.netlify.app" target="_blank" rel="noopener">English with Anna →</a></footer>
 
 <div class="who" id="who" hidden>
@@ -595,7 +595,7 @@ const topicOf=w=>{w=String(w).toUpperCase();for(const k in BW)if(BW[k].has(w))re
 function brkLinks(ids,extra){const n={};ids.filter(Boolean).forEach(i=>n[i]=(n[i]||0)+1);
   let L=Object.keys(n).sort((a,b)=>n[b]-n[a]).slice(0,2).map(i=>[i,"Practice "+BT[i]]);
   if(!L.length&&!(extra&&extra.length))L=[["vocab","Practice vocabulary"]];L=L.concat(extra||[]);
-  return `<div class="brk"><span>Keep learning on English Break:</span>${L.map(([h,t])=>`<a href="${BREAK_URL}#${h}" target="_blank" rel="noopener"${h.startsWith("learn")?' class="g"':""}>${h.startsWith("learn")?"📘":"📚"} ${esc(t)} →</a>`).join("")}</div>`}
+  return `<div class="brk"><span>Keep learning in The Practice Room:</span>${L.map(([h,t])=>`<a href="${BREAK_URL}#${h}" target="_blank" rel="noopener"${h.startsWith("learn")?' class="g"':""}>${h.startsWith("learn")?"📘":"📚"} ${esc(t)} →</a>`).join("")}</div>`}
 const brk=(words,extra)=>brkLinks(words.map(topicOf),extra);
 
 /* ===== cryptic clues, written to the real rules: the definition is always at the very start or the very end; the rest is wordplay, usually signaled by an indicator ===== */
